@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nguyễn Cát Nhật — CV Thực tập sinh Phát triển phần mềm">
+  <meta name="theme-color" content="#ffffff">
+  <title>Nguyễn Cát Nhật — Thực tập sinh Phát triển phần mềm</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171717;
+      --muted: #484848;
+      --accent: #244b69;
+      --line: #b8b8b8;
+    }
+    * { box-sizing: border-box; }
+    html { background: #ededed; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #ededed;
+      font: 9.5pt/1.35 Arial, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a { color: inherit; text-decoration: none; }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 18px auto;
+      padding: 15mm 17mm 13mm;
+      background: #fff;
+      box-shadow: 0 8px 30px #00000014;
+    }
+    header {
+      padding-bottom: 4mm;
+      border-bottom: 1.5px solid var(--ink);
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25pt;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+    .role { margin: 1.5mm 0 2mm; color: var(--accent); font-size: 10pt; font-weight: 700; }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1mm 4mm;
+      color: var(--muted);
+      font-size: 8.3pt;
+    }
+    .contact a { text-decoration: underline; text-underline-offset: 2px; }
+    section { margin-top: 4mm; }
+    h2 {
+      margin: 0 0 1.7mm;
+      padding-bottom: .8mm;
+      border-bottom: 1px solid var(--line);
+      color: var(--accent);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      letter-spacing: .35px;
+      text-transform: uppercase;
+    }
+    p { margin: 0; }
+    .summary { line-height: 1.4; }
+    .project { margin: 0 0 3mm; break-inside: avoid; }
+    .project:last-child { margin-bottom: 0; }
+    .project-heading, .education-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0 4mm;
+    }
+    h3 { margin: 0; font-size: 9.6pt; }
+    .project-link { color: var(--accent); font-size: 8pt; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .tech { margin: .7mm 0 1mm; color: var(--muted); font-size: 8.2pt; font-style: italic; }
+    ul { margin: 0; padding-left: 4.5mm; }
+    li { margin: 0 0 .7mm; padding-left: .3mm; }
+    li:last-child { margin-bottom: 0; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 1mm; }
+    .skill-row { display: grid; grid-template-columns: 31mm 1fr; gap: 2mm; }
+    .skill-row strong { font-size: 8.5pt; }
+    .skill-row span { color: var(--muted); }
+    .education-heading p { color: var(--muted); font-size: 8.7pt; }
+    .education-detail { margin-top: .5mm; color: var(--muted); }
+    .compact { line-height: 1.4; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      html, body { width: 210mm; background: #fff; }
+      .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+      a { text-decoration: none; }
+    }
+    @media screen and (max-width: 760px) {
+      .page { width: min(100%, 620px); min-height: 100vh; margin: 0 auto; padding: 10mm 7mm; }
+      .skills { grid-template-columns: 1fr; }
+      .skill-row { grid-template-columns: 34mm 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1>Nguyễn Cát Nhật</h1>
+      <p class="role">Thực tập sinh Phát triển phần mềm</p>
+      <div class="contact" aria-label="Thông tin liên hệ">
+        <a href="tel:+84918811752">+84 918 811 752</a>
+        <a href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
+        <a href="https://catnhat.pages.dev">Portfolio: catnhat.pages.dev</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Tóm tắt</h2>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, có kinh nghiệm thực hành xây dựng ứng dụng quản lý khách sạn bằng C++ và website phục vụ nhu cầu thực tế. Mong muốn ứng tuyển vị trí thực tập phát triển phần mềm, tập trung giải quyết vấn đề thực tiễn, xây dựng chức năng dễ bảo trì và học hỏi từ góp ý.</p>
+      </section>
+
+      <section>
+        <h2>Kỹ năng chuyên môn</h2>
+        <div class="skills">
+          <p class="skill-row"><strong>Lập trình</strong><span>C++, Java, Python, JavaScript</span></p>
+          <p class="skill-row"><strong>Phát triển web</strong><span>HTML, CSS, React</span></p>
+          <p class="skill-row"><strong>Cơ sở dữ liệu</strong><span>MySQL, SQL Server</span></p>
+          <p class="skill-row"><strong>API & công cụ</strong><span>REST API, Git, GitHub, VS Code</span></p>
+          <p class="skill-row"><strong>Triển khai</strong><span>Cloudflare Pages</span></p>
+          <p class="skill-row"><strong>Kiến thức bổ sung</strong><span>C#, Unity, kiến thức cơ bản về kiểm thử chức năng</span></p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Dự án tiêu biểu</h2>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Ứng dụng Quản lý Khách sạn</h3>
+          </div>
+          <p class="tech">C++ · Winsock · HTML · CSS · JavaScript · REST API</p>
+          <ul>
+            <li>Xây dựng các chức năng quản lý phòng, hồ sơ khách hàng, đặt phòng, dịch vụ, hóa đơn và thanh toán từng phần.</li>
+            <li>Kết nối giao diện trên trình duyệt với HTTP API viết bằng Winsock; lưu và tải dữ liệu ứng dụng từ tệp.</li>
+            <li>Triển khai đăng nhập theo vai trò và giới hạn hồ sơ khách hàng theo tài khoản đăng nhập ở phía máy chủ.</li>
+            <li>Xử lý hủy đặt phòng, dịch vụ gắn với đặt phòng, tính tiền theo số đêm và thanh toán từng phần.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Xưởng Tre Cát Nhật — Website doanh nghiệp</h3>
+            <a class="project-link" href="https://xuongtrecatnhat.pages.dev/">XEM WEBSITE ↗</a>
+          </div>
+          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages</p>
+          <ul>
+            <li>Xây dựng website giới thiệu sản phẩm và dịch vụ của xưởng tre, các công trình đã thực hiện, thư viện ảnh và thông tin liên hệ.</li>
+            <li>Bổ sung chức năng tìm kiếm sản phẩm, lọc theo danh mục và xem ảnh để khách dễ tra cứu.</li>
+            <li>Triển khai website trên Cloudflare Pages và quản lý mã nguồn bằng Git.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Ứng dụng AI giải quyết vấn đề</h2>
+        <p class="compact">Sử dụng trợ lý AI để tra cứu kỹ thuật, tìm hiểu các phương án và hỗ trợ lập trình; tự đối chiếu gợi ý với yêu cầu công việc trước khi áp dụng.</p>
+      </section>
+
+      <section>
+        <h2>Học vấn</h2>
+        <div class="education-heading">
+          <h3>Trường Cao đẳng Văn Lang Sài Gòn</h3>
+          <p>2023–2025</p>
+        </div>
+        <p class="education-detail">Ngành Công nghệ thông tin</p>
+      </section>
+
+      <section>
+        <h2>Ngoại ngữ</h2>
+        <p class="compact"><strong>Tiếng Việt:</strong> Bản ngữ &nbsp;·&nbsp; <strong>Tiếng Anh:</strong> Cơ bản; đọc hiểu tài liệu kỹ thuật đơn giản</p>
+      </section>
+    </main>
+  </article>
+</body>
+</html>

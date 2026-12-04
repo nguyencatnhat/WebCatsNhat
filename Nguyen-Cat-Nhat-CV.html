@@ -1,30 +1,26 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CV Nguyễn Cát Nhật — Thực tập sinh Phát triển phần mềm">
-  <meta name="theme-color" content="#172d29">
-  <title>Nguyễn Cát Nhật — CV Phát triển phần mềm</title>
+  <meta name="description" content="Nguyen Cat Nhat — Software Developer Intern CV">
+  <meta name="theme-color" content="#ffffff">
+  <title>Nguyen Cat Nhat — Software Developer Intern</title>
   <style>
     :root {
       color-scheme: light;
-      --ink: #1a2a27;
-      --muted: #64716c;
-      --forest: #172d29;
-      --green: #2e6354;
-      --mint: #e8f0eb;
-      --orange: #e78353;
-      --line: #dce3dd;
-      --paper: #fffefa;
+      --ink: #171717;
+      --muted: #484848;
+      --accent: #244b69;
+      --line: #b8b8b8;
     }
     * { box-sizing: border-box; }
-    html { background: #e9ede8; }
+    html { background: #ededed; }
     body {
       margin: 0;
       color: var(--ink);
-      background: #e9ede8;
-      font: 9.2pt/1.43 "Aptos", "Segoe UI", Arial, sans-serif;
+      background: #ededed;
+      font: 9.5pt/1.35 Arial, "Segoe UI", sans-serif;
       -webkit-font-smoothing: antialiased;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -34,348 +30,157 @@
       width: 210mm;
       min-height: 297mm;
       margin: 18px auto;
-      padding: 0 0 10mm;
-      overflow: hidden;
-      background: var(--paper);
-      box-shadow: 0 12px 40px #172d291c;
+      padding: 15mm 17mm 13mm;
+      background: #fff;
+      box-shadow: 0 8px 30px #00000014;
     }
-    .hero {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 30mm;
-      align-items: center;
-      min-height: 45mm;
-      padding: 9mm 12mm 8mm;
-      overflow: hidden;
-      color: #fffefa;
-      background: var(--forest);
+    header {
+      padding-bottom: 4mm;
+      border-bottom: 1.5px solid var(--ink);
+      text-align: center;
     }
-    .hero::after {
-      position: absolute;
-      right: 24mm;
-      bottom: -34mm;
-      width: 70mm;
-      height: 70mm;
-      border: 1px solid #ffffff1a;
-      border-radius: 50%;
-      content: "";
-    }
-    .hero-copy, .monogram { position: relative; z-index: 1; }
-    .eyebrow {
-      margin: 0 0 2mm;
-      color: #b6cec2;
-      font-size: 7pt;
-      font-weight: 700;
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-    }
-    .name {
+    h1 {
       margin: 0;
-      font-family: "Space Grotesk", "Segoe UI", sans-serif;
-      font-size: 29pt;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25pt;
       font-weight: 700;
-      letter-spacing: -.8px;
-      line-height: 1;
+      letter-spacing: .2px;
     }
-    .role {
-      margin: 2mm 0 0;
-      color: #f0b18c;
-      font-size: 10pt;
-      font-weight: 600;
-    }
-    .monogram {
-      display: grid;
-      width: 23mm;
-      height: 23mm;
-      align-items: center;
-      justify-items: center;
-      border: 1px solid #ffffff54;
-      border-radius: 50%;
-      color: #fffefa;
-      font-family: "Space Grotesk", "Segoe UI", sans-serif;
-      font-size: 21pt;
-      font-weight: 600;
-      letter-spacing: -2px;
-    }
-    .contact-bar {
+    .role { margin: 1.5mm 0 2mm; color: var(--accent); font-size: 10pt; font-weight: 700; }
+    .contact {
       display: flex;
       flex-wrap: wrap;
-      gap: 2mm 5mm;
-      padding: 3mm 12mm;
-      border-bottom: 1px solid var(--line);
+      justify-content: center;
+      gap: 1mm 4mm;
       color: var(--muted);
-      font-size: 7.5pt;
+      font-size: 8.3pt;
     }
-    .contact-bar a { color: var(--ink); }
-    .contact-item { display: inline-flex; align-items: center; gap: 1.5mm; }
-    .contact-item::before {
-      width: 1.5mm;
-      height: 1.5mm;
-      border-radius: 50%;
-      background: var(--orange);
-      content: "";
-    }
-    .layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(0, .9fr);
-      gap: 8mm;
-      padding: 7mm 12mm 0;
-    }
-    main, aside { min-width: 0; }
-    section { margin: 0 0 6mm; }
-    .section-heading {
-      display: flex;
-      align-items: center;
-      gap: 2.5mm;
-      margin: 0 0 2mm;
-      color: var(--green);
-      font-family: "Space Grotesk", "Segoe UI", sans-serif;
-      font-size: 9.3pt;
-      font-weight: 700;
-      letter-spacing: .5px;
+    .contact a { text-decoration: underline; text-underline-offset: 2px; }
+    section { margin-top: 4mm; }
+    h2 {
+      margin: 0 0 1.7mm;
+      padding-bottom: .8mm;
+      border-bottom: 1px solid var(--line);
+      color: var(--accent);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      letter-spacing: .35px;
       text-transform: uppercase;
     }
-    .section-heading span {
-      color: var(--orange);
-      font-size: 7pt;
-      letter-spacing: 1px;
-    }
-    .section-heading::after {
-      height: 1px;
-      flex: 1;
-      background: var(--line);
-      content: "";
-    }
     p { margin: 0; }
-    .summary { color: #3e4d48; text-align: left; }
-    .project {
-      position: relative;
-      padding: 0 0 4mm 4mm;
-      margin: 0 0 4mm;
-      border-left: 1px solid #bbcec2;
-      break-inside: avoid;
-    }
-    .project::before {
-      position: absolute;
-      top: 1mm;
-      left: -1.15mm;
-      width: 2mm;
-      height: 2mm;
-      border-radius: 50%;
-      background: var(--orange);
-      content: "";
-    }
-    .project:last-child { padding-bottom: 0; margin-bottom: 0; border-left-color: transparent; }
-    .project-title {
+    .summary { line-height: 1.4; }
+    .project { margin: 0 0 3mm; break-inside: avoid; }
+    .project:last-child { margin-bottom: 0; }
+    .project-heading, .education-heading {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
       justify-content: space-between;
-      gap: 1mm 3mm;
+      gap: 0 4mm;
     }
-    h3 { margin: 0; font-size: 9.5pt; line-height: 1.3; }
-    .project-link {
-      color: var(--green);
-      font-size: 7pt;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-    .tech {
-      margin: 1mm 0 1.4mm;
-      color: var(--muted);
-      font-size: 7.2pt;
-      font-weight: 600;
-    }
-    ul { padding-left: 4mm; margin: 0; }
-    li { margin: 0 0 1mm; color: #3e4d48; font-size: 8.6pt; line-height: 1.4; }
-    .skill-group {
-      padding: 0 0 3mm;
-      margin: 0 0 3mm;
-      border-bottom: 1px solid var(--line);
-      break-inside: avoid;
-    }
-    .skill-group:last-child { padding: 0; margin: 0; border: 0; }
-    .skill-label {
-      display: block;
-      margin-bottom: .7mm;
-      color: var(--ink);
-      font-size: 8.2pt;
-      font-weight: 700;
-    }
-    .skill-items { color: var(--muted); font-size: 8.1pt; line-height: 1.5; }
-    .education {
-      padding: 3mm;
-      border-radius: 2mm;
-      background: var(--mint);
-      break-inside: avoid;
-    }
-    .education h3 { font-size: 8.3pt; }
-    .education p { margin-top: 1mm; color: var(--muted); font-size: 8.1pt; }
-    .soft-list { padding-left: 3.5mm; }
-    .soft-list li { font-size: 8.4pt; }
-    .language { color: #3e4d48; font-size: 8.4pt; }
-    .footer-note {
-      display: flex;
-      align-items: center;
-      gap: 2mm;
-      padding-top: 2.5mm;
-      margin-top: 1mm;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 7pt;
-    }
-    .footer-note strong { color: var(--green); letter-spacing: .5px; }
+    h3 { margin: 0; font-size: 9.6pt; }
+    .project-link { color: var(--accent); font-size: 8pt; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .tech { margin: .7mm 0 1mm; color: var(--muted); font-size: 8.2pt; font-style: italic; }
+    ul { margin: 0; padding-left: 4.5mm; }
+    li { margin: 0 0 .7mm; padding-left: .3mm; }
+    li:last-child { margin-bottom: 0; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 1mm; }
+    .skill-row { display: grid; grid-template-columns: 31mm 1fr; gap: 2mm; }
+    .skill-row strong { font-size: 8.5pt; }
+    .skill-row span { color: var(--muted); }
+    .education-heading p { color: var(--muted); font-size: 8.7pt; }
+    .education-detail { margin-top: .5mm; color: var(--muted); }
+    .compact { line-height: 1.4; }
     @page { size: A4; margin: 0; }
     @media print {
       html, body { width: 210mm; background: #fff; }
       .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+      a { text-decoration: none; }
     }
     @media screen and (max-width: 760px) {
-      .page { width: min(100%, 620px); min-height: 100vh; margin: 0 auto; }
-      .hero { min-height: 38mm; padding: 8mm 7mm; grid-template-columns: 1fr 20mm; }
-      .name { font-size: clamp(22pt, 8vw, 29pt); }
-      .monogram { width: 17mm; height: 17mm; font-size: 16pt; }
-      .contact-bar { padding: 3mm 7mm; gap: 2mm 4mm; }
-      .layout { grid-template-columns: 1fr; gap: 0; padding: 6mm 7mm 0; }
-      aside { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
-      aside section { margin-bottom: 2mm; }
-    }
-    @media screen and (max-width: 420px) {
-      body { font-size: 9pt; }
-      .contact-bar { display: grid; grid-template-columns: 1fr; }
-      aside { grid-template-columns: 1fr; }
-      .project-title { align-items: flex-start; }
+      .page { width: min(100%, 620px); min-height: 100vh; margin: 0 auto; padding: 10mm 7mm; }
+      .skills { grid-template-columns: 1fr; }
+      .skill-row { grid-template-columns: 34mm 1fr; }
     }
   </style>
 </head>
 <body>
   <article class="page">
-    <header class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">CV · ỨNG TUYỂN THỰC TẬP</p>
-        <h1 class="name">Nguyễn Cát Nhật</h1>
-        <p class="role">Thực tập sinh Phát triển phần mềm · Software Developer Intern</p>
+    <header>
+      <h1>Nguyen Cat Nhat</h1>
+      <p class="role">Software Developer Intern</p>
+      <div class="contact" aria-label="Contact information">
+        <a href="tel:+84918811752">+84 918 811 752</a>
+        <a href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
+        <a href="https://catnhat.pages.dev">Portfolio: catnhat.pages.dev</a>
       </div>
-      <div class="monogram" aria-label="Chữ viết tắt Cát Nhật">CN</div>
     </header>
 
-    <div class="contact-bar" aria-label="Thông tin liên hệ">
-      <span class="contact-item">Bình Thạnh, TP. Hồ Chí Minh</span>
-      <a class="contact-item" href="tel:+84918811752">0918 811 752</a>
-      <a class="contact-item" href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
-      <a class="contact-item" href="https://github.com/nguyencatnhat">github.com/nguyencatnhat</a>
-      <a class="contact-item" href="https://catnhat.pages.dev">Portfolio</a>
-    </div>
+    <main>
+      <section>
+        <h2>Profile</h2>
+        <p class="summary">Information Technology graduate with hands-on experience building a C++ hotel management application and websites for real-world use. Interested in software development internships, with a focus on practical problem-solving, maintainable features, and learning from feedback.</p>
+      </section>
 
-    <div class="layout">
-      <main>
-        <section>
-          <h2 class="section-heading"><span>01</span> Giới thiệu chuyên môn</h2>
-          <p class="summary">Có nền tảng Công nghệ thông tin, đã thực hành xây dựng ứng dụng quản lý bằng C++ và website bằng HTML/CSS/JavaScript. Các dự án bao gồm kết nối giao diện với HTTP API, lưu dữ liệu vào tệp và triển khai website tĩnh.</p>
-        </section>
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills">
+          <p class="skill-row"><strong>Programming</strong><span>C++, Java, Python, JavaScript</span></p>
+          <p class="skill-row"><strong>Web</strong><span>HTML, CSS, React</span></p>
+          <p class="skill-row"><strong>Databases</strong><span>MySQL, SQL Server</span></p>
+          <p class="skill-row"><strong>APIs & tools</strong><span>REST APIs, Git, GitHub, VS Code</span></p>
+          <p class="skill-row"><strong>Deployment</strong><span>Cloudflare Pages</span></p>
+          <p class="skill-row"><strong>Additional</strong><span>C#, Unity, functional testing basics</span></p>
+        </div>
+      </section>
 
-        <section>
-          <h2 class="section-heading"><span>02</span> Dự án chọn lọc</h2>
-          <article class="project">
-            <div class="project-title">
-              <h3>Hotel Management · Ứng dụng quản lý khách sạn</h3>
-              <a class="project-link" href="https://github.com/nguyencatnhat/Hotel">MÃ NGUỒN ↗</a>
-            </div>
-            <p class="tech">C++ · Winsock · HTML · CSS · JavaScript · REST API</p>
-            <ul>
-              <li>Xây dựng các chức năng quản lý phòng, khách hàng, đặt phòng, dịch vụ, hóa đơn và thanh toán bằng C++.</li>
-              <li>Kết nối giao diện HTML/CSS/JavaScript với HTTP API viết bằng Winsock; lưu và tải dữ liệu ứng dụng từ tệp.</li>
-              <li>Triển khai đăng nhập theo vai trò và giới hạn dữ liệu khách hàng theo tài khoản ở phía máy chủ.</li>
-              <li>Xử lý đặt/hủy phòng, dịch vụ gắn với đặt phòng, tính tiền theo số đêm và dịch vụ, cùng thanh toán từng phần.</li>
-            </ul>
-          </article>
-
-          <article class="project">
-            <div class="project-title">
-              <h3>Website Xưởng Tre Cát Nhật</h3>
-              <a class="project-link" href="https://xuongtrecatnhat.pages.dev">XEM WEBSITE ↗</a>
-            </div>
-            <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages</p>
-            <ul>
-              <li>Thiết kế website giới thiệu sản phẩm tre, công trình đã thực hiện, hình ảnh và kênh liên hệ của xưởng.</li>
-              <li>Xây dựng danh mục sản phẩm có tìm kiếm, lọc theo nhóm và xem ảnh; tối ưu điều hướng để khách dễ tra cứu.</li>
-              <li>Tích hợp liên kết liên hệ; triển khai trên Cloudflare Pages và quản lý mã nguồn với Git/GitHub.</li>
-            </ul>
-          </article>
-
-          <article class="project">
-            <div class="project-title">
-              <h3>WebCatsNhat · Portfolio cá nhân</h3>
-              <a class="project-link" href="https://catnhat.pages.dev">XEM PORTFOLIO ↗</a>
-            </div>
-            <p class="tech">HTML · CSS · JavaScript · GitHub · Cloudflare Pages</p>
-            <ul>
-              <li>Thiết kế và xây dựng portfolio cá nhân giới thiệu thông tin, kỹ năng, dự án cùng các kênh liên hệ.</li>
-              <li>Triển khai bố cục responsive, menu điều hướng trên thiết bị di động và hiệu ứng hiện nội dung khi cuộn trang.</li>
-              <li>Đưa website lên Cloudflare Pages; cập nhật mã nguồn và nội dung qua GitHub.</li>
-            </ul>
-          </article>
-        </section>
-
-        <section>
-          <h2 class="section-heading"><span>03</span> Kỹ năng làm việc</h2>
-          <ul class="soft-list">
-            <li>Tự học, tra cứu tài liệu và chủ động cập nhật kiến thức.</li>
-            <li>Tiếp nhận góp ý, điều chỉnh và hoàn thiện phần việc.</li>
-            <li>Giao tiếp rõ ràng; phối hợp và chia sẻ thông tin trong nhóm.</li>
+      <section>
+        <h2>Selected Projects</h2>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Hotel Management Application</h3>
+          </div>
+          <p class="tech">C++ · Winsock · HTML · CSS · JavaScript · REST API</p>
+          <ul>
+            <li>Built workflows for room inventory, guest records, reservations, services, invoices, and partial payments.</li>
+            <li>Connected a browser-based interface to an HTTP API built with Winsock; saved and loaded application data from files.</li>
+            <li>Implemented role-based sign-in and restricted customer records to the signed-in account on the server side.</li>
+            <li>Handled reservation cancellation, services linked to bookings, nightly-rate calculations, and split payments.</li>
           </ul>
-        </section>
-      </main>
+        </article>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Xuong Tre Cat Nhat — Business Website</h3>
+            <a class="project-link" href="https://xuongtrecatnhat.pages.dev/">LIVE WEBSITE ↗</a>
+          </div>
+          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages</p>
+          <ul>
+            <li>Built a product and services website for a bamboo workshop, presenting products, completed work, photo galleries, and contact options.</li>
+            <li>Added product search, category filters, and image viewing to help visitors browse the catalogue.</li>
+            <li>Published the site on Cloudflare Pages and maintained its source with Git.</li>
+          </ul>
+        </article>
+      </section>
 
-      <aside>
-        <section>
-          <h2 class="section-heading"><span>04</span> Năng lực</h2>
-          <div class="skill-group">
-            <span class="skill-label">Ngôn ngữ lập trình</span>
-            <p class="skill-items">C++ · Java · Python · JavaScript</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">Web</span>
-            <p class="skill-items">HTML · CSS · React.js</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">Cơ sở dữ liệu</span>
-            <p class="skill-items">MySQL · SQL Server</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">API & công cụ</span>
-            <p class="skill-items">REST API · Git · GitHub · VS Code · Visual Studio</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">Triển khai</span>
-            <p class="skill-items">Cloudflare Pages</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">Kiến thức đã học</span>
-            <p class="skill-items">C# · Unity · Kiến thức cơ bản về test case và kiểm thử chức năng (đã học).</p>
-          </div>
-          <div class="skill-group">
-            <span class="skill-label">Ứng dụng AI</span>
-            <p class="skill-items">Thành thạo sử dụng AI để tra cứu, phân tích vấn đề và hỗ trợ lập trình; kiểm tra lại nội dung trước khi áp dụng.</p>
-          </div>
-        </section>
+      <section>
+        <h2>AI-Assisted Problem Solving</h2>
+        <p class="compact">Use AI assistants for technical research, exploring solutions, and programming support; review suggestions against the task before applying them.</p>
+      </section>
 
-        <section>
-          <h2 class="section-heading"><span>05</span> Học vấn</h2>
-          <div class="education">
-            <h3>Trường Cao đẳng Văn Lang Sài Gòn</h3>
-            <p>Công nghệ thông tin<br>2023 – 2025</p>
-          </div>
-        </section>
+      <section>
+        <h2>Education</h2>
+        <div class="education-heading">
+          <h3>Van Lang Saigon College</h3>
+          <p>2023–2025</p>
+        </div>
+        <p class="education-detail">Information Technology</p>
+      </section>
 
-        <section>
-          <h2 class="section-heading"><span>06</span> Ngoại ngữ</h2>
-          <p class="language"><strong>Tiếng Anh</strong><br>Cơ bản; đọc hiểu tài liệu kỹ thuật đơn giản.</p>
-        </section>
-
-        <p class="footer-note"><strong>CATNHAT.DEV</strong> <span>·</span> Học · Thử · Làm</p>
-      </aside>
-    </div>
+      <section>
+        <h2>Languages</h2>
+        <p class="compact"><strong>Vietnamese:</strong> Native &nbsp;·&nbsp; <strong>English:</strong> Basic; able to read simple technical documentation</p>
+      </section>
+    </main>
   </article>
 </body>
 </html>
