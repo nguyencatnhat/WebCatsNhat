@@ -37,7 +37,7 @@
     header {
       padding-bottom: 4mm;
       border-bottom: 1.5px solid var(--ink);
-      text-align: center;
+      text-align: left;
     }
     h1 {
       margin: 0;
@@ -50,7 +50,7 @@
     .contact {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: flex-start;
       gap: 1mm 4mm;
       color: var(--muted);
       font-size: 8.3pt;
@@ -84,8 +84,8 @@
     ul { margin: 0; padding-left: 4.5mm; }
     li { margin: 0 0 .7mm; padding-left: .3mm; }
     li:last-child { margin-bottom: 0; }
-    .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 1mm; }
-    .skill-row { display: grid; grid-template-columns: 31mm 1fr; gap: 2mm; }
+    .skills { display: block; }
+    .skill-row { margin-bottom: 1mm; }
     .skill-row strong { font-size: 8.5pt; }
     .skill-row span { color: var(--muted); }
     .education-heading p { color: var(--muted); font-size: 8.7pt; }
@@ -99,8 +99,7 @@
     }
     @media screen and (max-width: 760px) {
       .page { width: min(100%, 620px); min-height: 100vh; margin: 0 auto; padding: 10mm 7mm; }
-      .skills { grid-template-columns: 1fr; }
-      .skill-row { grid-template-columns: 34mm 1fr; }
+      .skill-row { margin-bottom: 1.5mm; }
     }
   </style>
 </head>
@@ -108,7 +107,7 @@
   <article class="page">
     <header>
       <h1>Nguyen Cat Nhat</h1>
-      <p class="role">Software Developer Intern</p>
+      <p class="role">Software Developer Intern | Web Development</p>
       <div class="contact" aria-label="Contact information">
         <a href="tel:+84918811752">+84 918 811 752</a>
         <a href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
@@ -119,18 +118,17 @@
     <main>
       <section>
         <h2>Profile</h2>
-        <p class="summary">Information Technology graduate with hands-on experience building a C++ hotel management application and websites for real-world use. Interested in software development internships, with a focus on practical problem-solving, maintainable features, and learning from feedback.</p>
+        <p class="summary">Information Technology graduate seeking a software development internship. Built a C++ hotel management application and deployed small-business websites, with hands-on experience in JavaScript interfaces, business-rule validation, and AI-assisted development.</p>
       </section>
 
       <section>
         <h2>Technical Skills</h2>
         <div class="skills">
-          <p class="skill-row"><strong>Programming</strong><span>C++, Java, Python, JavaScript</span></p>
-          <p class="skill-row"><strong>Web</strong><span>HTML, CSS, React</span></p>
-          <p class="skill-row"><strong>Databases</strong><span>MySQL, SQL Server</span></p>
-          <p class="skill-row"><strong>APIs & tools</strong><span>REST APIs, Git, GitHub, VS Code</span></p>
-          <p class="skill-row"><strong>Deployment</strong><span>Cloudflare Pages</span></p>
-          <p class="skill-row"><strong>Additional</strong><span>C#, Unity, functional testing basics</span></p>
+          <p class="skill-row"><strong>Programming:</strong> <span>C++, JavaScript, Java, Python</span></p>
+          <p class="skill-row"><strong>Web:</strong> <span>HTML, CSS, React</span></p>
+          <p class="skill-row"><strong>Database:</strong> <span>MySQL</span></p>
+          <p class="skill-row"><strong>Tools:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
+          <p class="skill-row"><strong>Testing:</strong> <span>Functional testing, edge-case validation</span></p>
         </div>
       </section>
 
@@ -140,31 +138,31 @@
           <div class="project-heading">
             <h3>Hotel Management Application</h3>
           </div>
-          <p class="tech">C++ · Winsock · HTML · CSS · JavaScript · REST API</p>
+          <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
           <ul>
-            <li>Built workflows for room inventory, guest records, reservations, services, invoices, and partial payments.</li>
-            <li>Connected a browser-based interface to an HTTP API built with Winsock; saved and loaded application data from files.</li>
-            <li>Implemented role-based sign-in and restricted customer records to the signed-in account on the server side.</li>
-            <li>Handled reservation cancellation, services linked to bookings, nightly-rate calculations, and split payments.</li>
+            <li>Implemented separate administrator and customer workflows, restricting customers to managing their own bookings and invoice payments.</li>
+            <li>Validated room status and stay dates; calculated invoices from nightly rates, stay length, and selected services; supported partial payments and rejected overpayments.</li>
+            <li>Built a C++ Winsock HTTP server to serve the HTML/CSS/JavaScript interface and persist application data in a local text file.</li>
           </ul>
         </article>
         <article class="project">
           <div class="project-heading">
-            <h3>Xuong Tre Cat Nhat — Business Website</h3>
-            <a class="project-link" href="https://xuongtrecatnhat.pages.dev/">LIVE WEBSITE ↗</a>
+            <h3>Small-Business Websites — Product Discovery & Catalogues</h3>
           </div>
-          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages</p>
+          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages ·
+            <a href="https://xuongtrecatnhat.pages.dev/">Bamboo workshop demo</a> ·
+            <a href="https://bloomeflorist.pages.dev/">Wedding florist demo</a>
+          </p>
           <ul>
-            <li>Built a product and services website for a bamboo workshop, presenting products, completed work, photo galleries, and contact options.</li>
-            <li>Added product search, category filters, and image viewing to help visitors browse the catalogue.</li>
-            <li>Published the site on Cloudflare Pages and maintained its source with Git.</li>
+            <li>Built and deployed two business websites, organizing product, service, gallery, and contact information for a bamboo workshop and a wedding florist.</li>
+            <li>Added JavaScript product search, category filters, and image carousels to the bamboo catalogue; built the florist's data-driven flower catalogue, category navigation, and lightbox galleries.</li>
           </ul>
         </article>
       </section>
 
       <section>
-        <h2>AI-Assisted Problem Solving</h2>
-        <p class="compact">Use AI assistants for technical research, exploring solutions, and programming support; review suggestions against the task before applying them.</p>
+        <h2>AI-Assisted Development</h2>
+        <p class="compact">Use AI assistants to break down requirements, compare implementation approaches, identify edge cases, and support debugging; review and verify suggestions against requirements and tests before integration.</p>
       </section>
 
       <section>

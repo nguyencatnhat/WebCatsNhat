@@ -37,7 +37,7 @@
     header {
       padding-bottom: 4mm;
       border-bottom: 1.5px solid var(--ink);
-      text-align: center;
+      text-align: left;
     }
     h1 {
       margin: 0;
@@ -50,7 +50,7 @@
     .contact {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: flex-start;
       gap: 1mm 4mm;
       color: var(--muted);
       font-size: 8.3pt;
@@ -84,8 +84,8 @@
     ul { margin: 0; padding-left: 4.5mm; }
     li { margin: 0 0 .7mm; padding-left: .3mm; }
     li:last-child { margin-bottom: 0; }
-    .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 1mm; }
-    .skill-row { display: grid; grid-template-columns: 31mm 1fr; gap: 2mm; }
+    .skills { display: block; }
+    .skill-row { margin-bottom: 1mm; }
     .skill-row strong { font-size: 8.5pt; }
     .skill-row span { color: var(--muted); }
     .education-heading p { color: var(--muted); font-size: 8.7pt; }
@@ -99,8 +99,7 @@
     }
     @media screen and (max-width: 760px) {
       .page { width: min(100%, 620px); min-height: 100vh; margin: 0 auto; padding: 10mm 7mm; }
-      .skills { grid-template-columns: 1fr; }
-      .skill-row { grid-template-columns: 34mm 1fr; }
+      .skill-row { margin-bottom: 1.5mm; }
     }
   </style>
 </head>
@@ -108,7 +107,7 @@
   <article class="page">
     <header>
       <h1>Nguyễn Cát Nhật</h1>
-      <p class="role">Thực tập sinh Phát triển phần mềm</p>
+      <p class="role">Thực tập sinh Phát triển phần mềm | Web</p>
       <div class="contact" aria-label="Thông tin liên hệ">
         <a href="tel:+84918811752">+84 918 811 752</a>
         <a href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
@@ -119,18 +118,17 @@
     <main>
       <section>
         <h2>Tóm tắt</h2>
-        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, có kinh nghiệm thực hành xây dựng ứng dụng quản lý khách sạn bằng C++ và website phục vụ nhu cầu thực tế. Mong muốn ứng tuyển vị trí thực tập phát triển phần mềm, tập trung giải quyết vấn đề thực tiễn, xây dựng chức năng dễ bảo trì và học hỏi từ góp ý.</p>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, đang tìm kiếm cơ hội thực tập phát triển phần mềm. Đã xây dựng ứng dụng quản lý khách sạn bằng C++ và triển khai website cho doanh nghiệp nhỏ; có kinh nghiệm với giao diện JavaScript, kiểm tra quy tắc nghiệp vụ và hỗ trợ phát triển bằng AI.</p>
       </section>
 
       <section>
         <h2>Kỹ năng chuyên môn</h2>
         <div class="skills">
-          <p class="skill-row"><strong>Lập trình</strong><span>C++, Java, Python, JavaScript</span></p>
-          <p class="skill-row"><strong>Phát triển web</strong><span>HTML, CSS, React</span></p>
-          <p class="skill-row"><strong>Cơ sở dữ liệu</strong><span>MySQL, SQL Server</span></p>
-          <p class="skill-row"><strong>API & công cụ</strong><span>REST API, Git, GitHub, VS Code</span></p>
-          <p class="skill-row"><strong>Triển khai</strong><span>Cloudflare Pages</span></p>
-          <p class="skill-row"><strong>Kiến thức bổ sung</strong><span>C#, Unity, kiến thức cơ bản về kiểm thử chức năng</span></p>
+          <p class="skill-row"><strong>Lập trình:</strong> <span>C++, JavaScript, Java, Python</span></p>
+          <p class="skill-row"><strong>Phát triển web:</strong> <span>HTML, CSS, React</span></p>
+          <p class="skill-row"><strong>Cơ sở dữ liệu:</strong> <span>MySQL</span></p>
+          <p class="skill-row"><strong>Công cụ:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
+          <p class="skill-row"><strong>Kiểm thử:</strong> <span>Kiểm thử chức năng, kiểm tra trường hợp biên</span></p>
         </div>
       </section>
 
@@ -140,31 +138,31 @@
           <div class="project-heading">
             <h3>Ứng dụng Quản lý Khách sạn</h3>
           </div>
-          <p class="tech">C++ · Winsock · HTML · CSS · JavaScript · REST API</p>
+          <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
           <ul>
-            <li>Xây dựng các chức năng quản lý phòng, hồ sơ khách hàng, đặt phòng, dịch vụ, hóa đơn và thanh toán từng phần.</li>
-            <li>Kết nối giao diện trên trình duyệt với HTTP API viết bằng Winsock; lưu và tải dữ liệu ứng dụng từ tệp.</li>
-            <li>Triển khai đăng nhập theo vai trò và giới hạn hồ sơ khách hàng theo tài khoản đăng nhập ở phía máy chủ.</li>
-            <li>Xử lý hủy đặt phòng, dịch vụ gắn với đặt phòng, tính tiền theo số đêm và thanh toán từng phần.</li>
+            <li>Xây dựng luồng riêng cho quản trị viên và khách hàng; khách chỉ được quản lý đặt phòng và thanh toán hóa đơn của chính mình.</li>
+            <li>Kiểm tra tình trạng phòng và ngày lưu trú; tính hóa đơn theo giá phòng, số đêm và dịch vụ đã chọn; hỗ trợ thanh toán một phần và từ chối thanh toán vượt hóa đơn.</li>
+            <li>Phát triển HTTP server bằng C++/Winsock để phục vụ giao diện HTML/CSS/JavaScript và lưu dữ liệu ứng dụng vào tệp văn bản cục bộ.</li>
           </ul>
         </article>
         <article class="project">
           <div class="project-heading">
-            <h3>Xưởng Tre Cát Nhật — Website doanh nghiệp</h3>
-            <a class="project-link" href="https://xuongtrecatnhat.pages.dev/">XEM WEBSITE ↗</a>
+            <h3>Website doanh nghiệp nhỏ — Tìm kiếm sản phẩm & danh mục</h3>
           </div>
-          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages</p>
+          <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages ·
+            <a href="https://xuongtrecatnhat.pages.dev/">Demo xưởng tre</a> ·
+            <a href="https://bloomeflorist.pages.dev/">Demo website hoa cưới</a>
+          </p>
           <ul>
-            <li>Xây dựng website giới thiệu sản phẩm và dịch vụ của xưởng tre, các công trình đã thực hiện, thư viện ảnh và thông tin liên hệ.</li>
-            <li>Bổ sung chức năng tìm kiếm sản phẩm, lọc theo danh mục và xem ảnh để khách dễ tra cứu.</li>
-            <li>Triển khai website trên Cloudflare Pages và quản lý mã nguồn bằng Git.</li>
+            <li>Xây dựng và triển khai hai website, sắp xếp nội dung sản phẩm, dịch vụ, thư viện ảnh và liên hệ cho xưởng tre và cửa hàng hoa cưới.</li>
+            <li>Bổ sung tìm kiếm sản phẩm, lọc danh mục và carousel ảnh cho website xưởng tre; xây dựng danh mục hoa theo dữ liệu, điều hướng theo loại hoa và thư viện ảnh phóng lớn cho website hoa cưới.</li>
           </ul>
         </article>
       </section>
 
       <section>
-        <h2>Ứng dụng AI giải quyết vấn đề</h2>
-        <p class="compact">Sử dụng trợ lý AI để tra cứu kỹ thuật, tìm hiểu các phương án và hỗ trợ lập trình; tự đối chiếu gợi ý với yêu cầu công việc trước khi áp dụng.</p>
+        <h2>Phát triển phần mềm có hỗ trợ AI</h2>
+        <p class="compact">Sử dụng trợ lý AI để phân tích yêu cầu, so sánh phương án triển khai, tìm trường hợp biên và hỗ trợ gỡ lỗi; review và kiểm chứng gợi ý theo yêu cầu, kiểm thử trước khi tích hợp.</p>
       </section>
 
       <section>
