@@ -11,8 +11,8 @@
       color-scheme: light;
       --ink: #171717;
       --muted: #484848;
-      --accent: #244b69;
-      --line: #b8b8b8;
+      --accent: #315b4a;
+      --line: #d6ddd7;
     }
     * { box-sizing: border-box; }
     html { background: #ededed; }
@@ -33,18 +33,19 @@
       padding: 15mm 17mm 13mm;
       background: #fff;
       box-shadow: 0 8px 30px #00000014;
+      border-top: 3px solid var(--accent);
     }
     header {
       padding-bottom: 4mm;
-      border-bottom: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--line);
       text-align: left;
     }
     h1 {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Segoe UI", Arial, sans-serif;
       font-size: 25pt;
       font-weight: 700;
-      letter-spacing: .2px;
+      letter-spacing: -.5px;
     }
     .role { margin: 1.5mm 0 2mm; color: var(--accent); font-size: 10pt; font-weight: 700; }
     .contact {
@@ -62,9 +63,9 @@
       padding-bottom: .8mm;
       border-bottom: 1px solid var(--line);
       color: var(--accent);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 11pt;
-      letter-spacing: .35px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 10pt;
+      letter-spacing: .7px;
       text-transform: uppercase;
     }
     p { margin: 0; }
@@ -118,7 +119,7 @@
     <main>
       <section>
         <h2>Profile</h2>
-        <p class="summary">Information Technology graduate seeking a software development internship. Built a C++ hotel management application and deployed small-business websites, with hands-on experience in JavaScript interfaces, business-rule validation, and AI-assisted development.</p>
+        <p class="summary">Information Technology graduate seeking a software development internship, with a focus on web and application development. Independently built projects from implementation through deployment, including a C++ hotel management application and two portfolio websites. All projects below are self-directed work, not client engagements or company employment.</p>
       </section>
 
       <section>
@@ -133,29 +134,29 @@
       </section>
 
       <section>
-        <h2>Selected Projects</h2>
+        <h2>Selected Personal Projects</h2>
         <article class="project">
           <div class="project-heading">
             <h3>Hotel Management Application</h3>
           </div>
           <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
           <ul>
-            <li>Implemented separate administrator and customer workflows, restricting customers to managing their own bookings and invoice payments.</li>
-            <li>Validated room status and stay dates; calculated invoices from nightly rates, stay length, and selected services; supported partial payments and rejected overpayments.</li>
-            <li>Built a C++ Winsock HTTP server to serve the HTML/CSS/JavaScript interface and persist application data in a local text file.</li>
+            <li>Designed and built separate administrator and customer workflows, limiting each customer to their own bookings and invoices.</li>
+            <li>Handled room availability, stay dates, service charges, invoice calculation, partial payments, and overpayment prevention.</li>
+            <li>Built a C++/Winsock HTTP server, connected it to an HTML/CSS/JavaScript interface, and persisted data locally.</li>
           </ul>
         </article>
         <article class="project">
           <div class="project-heading">
-            <h3>Small-Business Websites — Product Discovery & Catalogues</h3>
+            <h3>Product & Wedding Florist Websites (2 projects)</h3>
           </div>
           <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages ·
             <a href="https://xuongtrecatnhat.pages.dev/">Bamboo workshop demo</a> ·
             <a href="https://bloomeflorist.pages.dev/">Wedding florist demo</a>
           </p>
           <ul>
-            <li>Built and deployed two business websites, organizing product, service, gallery, and contact information for a bamboo workshop and a wedding florist.</li>
-            <li>Added JavaScript product search, category filters, and image carousels to the bamboo catalogue; built the florist's data-driven flower catalogue, category navigation, and lightbox galleries.</li>
+            <li>Independently built and deployed two portfolio websites themed around a bamboo workshop and wedding flowers, organizing their content, catalogues, galleries, and contact details.</li>
+            <li>Implemented product search, category filters, and image carousels; built a data-driven flower catalogue, category navigation, and lightbox galleries.</li>
           </ul>
         </article>
       </section>

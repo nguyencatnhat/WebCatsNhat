@@ -11,8 +11,8 @@
       color-scheme: light;
       --ink: #171717;
       --muted: #484848;
-      --accent: #244b69;
-      --line: #b8b8b8;
+      --accent: #315b4a;
+      --line: #d6ddd7;
     }
     * { box-sizing: border-box; }
     html { background: #ededed; }
@@ -33,18 +33,19 @@
       padding: 15mm 17mm 13mm;
       background: #fff;
       box-shadow: 0 8px 30px #00000014;
+      border-top: 3px solid var(--accent);
     }
     header {
       padding-bottom: 4mm;
-      border-bottom: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--line);
       text-align: left;
     }
     h1 {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Segoe UI", Arial, sans-serif;
       font-size: 25pt;
       font-weight: 700;
-      letter-spacing: .2px;
+      letter-spacing: -.5px;
     }
     .role { margin: 1.5mm 0 2mm; color: var(--accent); font-size: 10pt; font-weight: 700; }
     .contact {
@@ -62,9 +63,9 @@
       padding-bottom: .8mm;
       border-bottom: 1px solid var(--line);
       color: var(--accent);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 11pt;
-      letter-spacing: .35px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 10pt;
+      letter-spacing: .7px;
       text-transform: uppercase;
     }
     p { margin: 0; }
@@ -118,7 +119,7 @@
     <main>
       <section>
         <h2>Tóm tắt</h2>
-        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, đang tìm kiếm cơ hội thực tập phát triển phần mềm. Đã xây dựng ứng dụng quản lý khách sạn bằng C++ và triển khai website cho doanh nghiệp nhỏ; có kinh nghiệm với giao diện JavaScript, kiểm tra quy tắc nghiệp vụ và hỗ trợ phát triển bằng AI.</p>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, định hướng phát triển phần mềm và web, đang tìm cơ hội thực tập để phát triển chuyên môn. Tự thực hiện các dự án cá nhân từ xây dựng chức năng đến triển khai, gồm ứng dụng quản lý khách sạn C++ và hai website giới thiệu sản phẩm. Các dự án dưới đây do cá nhân thực hiện, không phải công việc cho doanh nghiệp hay khách hàng.</p>
       </section>
 
       <section>
@@ -133,29 +134,29 @@
       </section>
 
       <section>
-        <h2>Dự án tiêu biểu</h2>
+        <h2>Dự án cá nhân tiêu biểu</h2>
         <article class="project">
           <div class="project-heading">
             <h3>Ứng dụng Quản lý Khách sạn</h3>
           </div>
           <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
           <ul>
-            <li>Xây dựng luồng riêng cho quản trị viên và khách hàng; khách chỉ được quản lý đặt phòng và thanh toán hóa đơn của chính mình.</li>
-            <li>Kiểm tra tình trạng phòng và ngày lưu trú; tính hóa đơn theo giá phòng, số đêm và dịch vụ đã chọn; hỗ trợ thanh toán một phần và từ chối thanh toán vượt hóa đơn.</li>
-            <li>Phát triển HTTP server bằng C++/Winsock để phục vụ giao diện HTML/CSS/JavaScript và lưu dữ liệu ứng dụng vào tệp văn bản cục bộ.</li>
+            <li>Tự thiết kế và xây dựng ứng dụng với luồng riêng cho quản trị viên và khách; giới hạn khách chỉ quản lý đặt phòng, hóa đơn của chính mình.</li>
+            <li>Xử lý trạng thái phòng, ngày lưu trú và dịch vụ; tính hóa đơn, hỗ trợ thanh toán một phần và chặn khoản thanh toán vượt số dư.</li>
+            <li>Xây dựng HTTP server bằng C++/Winsock, kết nối giao diện HTML/CSS/JavaScript và lưu dữ liệu cục bộ.</li>
           </ul>
         </article>
         <article class="project">
           <div class="project-heading">
-            <h3>Website doanh nghiệp nhỏ — Tìm kiếm sản phẩm & danh mục</h3>
+            <h3>Website giới thiệu sản phẩm & hoa cưới (2 dự án)</h3>
           </div>
           <p class="tech">HTML · CSS · JavaScript · Cloudflare Pages ·
             <a href="https://xuongtrecatnhat.pages.dev/">Demo xưởng tre</a> ·
             <a href="https://bloomeflorist.pages.dev/">Demo website hoa cưới</a>
           </p>
           <ul>
-            <li>Xây dựng và triển khai hai website, sắp xếp nội dung sản phẩm, dịch vụ, thư viện ảnh và liên hệ cho xưởng tre và cửa hàng hoa cưới.</li>
-            <li>Bổ sung tìm kiếm sản phẩm, lọc danh mục và carousel ảnh cho website xưởng tre; xây dựng danh mục hoa theo dữ liệu, điều hướng theo loại hoa và thư viện ảnh phóng lớn cho website hoa cưới.</li>
+            <li>Tự xây dựng và triển khai hai website portfolio theo chủ đề xưởng tre và hoa cưới; tổ chức nội dung, danh mục, thư viện ảnh và thông tin liên hệ.</li>
+            <li>Tạo tìm kiếm, lọc sản phẩm và carousel ảnh; phát triển danh mục hoa theo dữ liệu, điều hướng theo loại hoa và thư viện ảnh phóng lớn.</li>
           </ul>
         </article>
       </section>
