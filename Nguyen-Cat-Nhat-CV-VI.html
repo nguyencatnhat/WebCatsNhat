@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nguyễn Cát Nhật — Công nghệ thông tin, phát triển phần mềm và web">
+  <meta name="description" content="Nguyễn Cát Nhật — Phát triển phần mềm và ứng dụng web">
   <meta name="theme-color" content="#ffffff">
-  <title>Nguyễn Cát Nhật — Công nghệ thông tin</title>
+  <title>Nguyễn Cát Nhật — Phần mềm & Web</title>
   <style>
     :root {
       color-scheme: light;
       --ink: #171717;
-      --muted: #484848;
+      --muted: #52615a;
       --accent: #315b4a;
-      --line: #d6ddd7;
+      --line: #dce3dd;
     }
     * { box-sizing: border-box; }
     html { background: #ededed; }
@@ -20,7 +20,7 @@
       margin: 0;
       color: var(--ink);
       background: #ededed;
-      font: 9.5pt/1.35 Arial, "Segoe UI", sans-serif;
+      font: 9.5pt/1.4 "Segoe UI", Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -32,45 +32,70 @@
       margin: 18px auto;
       padding: 15mm 17mm 13mm;
       background: #fff;
-      box-shadow: 0 8px 30px #00000014;
-      border-top: 3px solid var(--accent);
+      box-shadow: 0 12px 36px #16251d14;
+      border-top: 4px solid var(--accent);
     }
     header {
-      padding-bottom: 4mm;
+      padding-bottom: 4.5mm;
       border-bottom: 1px solid var(--line);
       text-align: left;
     }
     h1 {
       margin: 0;
       font-family: "Segoe UI", Arial, sans-serif;
-      font-size: 25pt;
+      font-size: 29pt;
       font-weight: 700;
-      letter-spacing: -.5px;
+      letter-spacing: -.8px;
+      line-height: 1.08;
     }
-    .role { margin: 1.5mm 0 2mm; color: var(--accent); font-size: 10pt; font-weight: 700; }
+    .role {
+      margin: 2mm 0 3mm;
+      color: var(--accent);
+      font-size: 9pt;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
     .contact {
       display: flex;
       flex-wrap: wrap;
       justify-content: flex-start;
-      gap: 1mm 4mm;
+      gap: 1.5mm 0;
       color: var(--muted);
-      font-size: 8.3pt;
+      font-size: 8.2pt;
     }
-    .contact a { text-decoration: underline; text-underline-offset: 2px; }
-    section { margin-top: 4mm; }
+    .contact a { text-decoration: none; }
+    .contact a + a {
+      margin-left: 3.5mm;
+      padding-left: 3.5mm;
+      border-left: 1px solid var(--line);
+    }
+    section { margin-top: 5mm; }
     h2 {
-      margin: 0 0 1.7mm;
-      padding-bottom: .8mm;
-      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      margin: 0 0 2.2mm;
       color: var(--accent);
       font-family: "Segoe UI", Arial, sans-serif;
-      font-size: 10pt;
-      letter-spacing: .7px;
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 1px;
       text-transform: uppercase;
     }
+    h2::after { height: 1px; flex: 1; background: var(--line); content: ""; }
     p { margin: 0; }
-    .summary { line-height: 1.4; }
-    .project { margin: 0 0 3mm; break-inside: avoid; }
+    .summary {
+      padding-left: 3mm;
+      border-left: 2px solid var(--accent);
+      line-height: 1.48;
+    }
+    .project {
+      margin: 0 0 3.2mm;
+      padding-left: 3mm;
+      border-left: 1px solid var(--line);
+      break-inside: avoid;
+    }
     .project:last-child { margin-bottom: 0; }
     .project-heading, .education-heading {
       display: flex;
@@ -79,19 +104,31 @@
       justify-content: space-between;
       gap: 0 4mm;
     }
-    h3 { margin: 0; font-size: 9.6pt; }
-    .project-link { color: var(--accent); font-size: 8pt; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
-    .tech { margin: .7mm 0 1mm; color: var(--muted); font-size: 8.2pt; font-style: italic; }
+    h3 { margin: 0; font-size: 10pt; font-weight: 700; }
+    .project-link {
+      color: var(--accent);
+      font-size: 7.8pt;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .tech {
+      margin: .7mm 0 1mm;
+      color: var(--muted);
+      font-size: 7.9pt;
+      font-style: normal;
+      letter-spacing: .15px;
+    }
     ul { margin: 0; padding-left: 4.5mm; }
     li { margin: 0 0 .7mm; padding-left: .3mm; }
     li:last-child { margin-bottom: 0; }
     .skills { display: block; }
-    .skill-row { margin-bottom: 1mm; }
+    .skill-row { margin-bottom: 1.1mm; }
     .skill-row strong { font-size: 8.5pt; }
     .skill-row span { color: var(--muted); }
     .education-heading p { color: var(--muted); font-size: 8.7pt; }
     .education-detail { margin-top: .5mm; color: var(--muted); }
-    .compact { line-height: 1.4; }
+    .compact { line-height: 1.45; }
     @page { size: A4; margin: 0; }
     @media print {
       html, body { width: 210mm; background: #fff; }
@@ -108,7 +145,7 @@
   <article class="page">
     <header>
       <h1>Nguyễn Cát Nhật</h1>
-      <p class="role">Công nghệ thông tin | Phát triển phần mềm & Web</p>
+      <p class="role">Phát triển phần mềm · Ứng dụng web</p>
       <div class="contact" aria-label="Thông tin liên hệ">
         <a href="tel:+84918811752">+84 918 811 752</a>
         <a href="mailto:nguyencatnhat7777@gmail.com">nguyencatnhat7777@gmail.com</a>
@@ -119,7 +156,7 @@
     <main>
       <section>
         <h2>Tóm tắt</h2>
-        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, có nền tảng phát triển phần mềm và web. Tích lũy kinh nghiệm thực hành qua ba dự án cá nhân tự xây dựng và triển khai, gồm ứng dụng quản lý khách sạn bằng C++ và hai website tương tác. Tập trung chuyển quy tắc nghiệp vụ thành luồng xử lý rõ ràng, kiểm tra trường hợp biên và hoàn thiện giao diện web.</p>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, có kinh nghiệm thực hành xây dựng và triển khai phần mềm, website qua ba dự án cá nhân. Thế mạnh là chuyển quy tắc nghiệp vụ thành luồng xử lý rõ ràng, kiểm tra trường hợp biên và phát triển giao diện web.</p>
       </section>
 
       <section>
