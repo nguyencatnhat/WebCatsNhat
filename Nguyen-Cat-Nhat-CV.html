@@ -156,15 +156,16 @@
     <main>
       <section>
         <h2>Profile</h2>
-        <p class="summary">Information Technology graduate with three personal projects: a C++ hotel management application and two interactive websites. Project work covers business logic, web features, and deployment.</p>
+        <p class="summary">Information Technology graduate with three personal projects: an ASP.NET Core hotel management web app and two interactive websites. Project work covers booking and billing workflows, API development, and testing.</p>
       </section>
 
       <section>
         <h2>Technical Skills</h2>
         <div class="skills">
-          <p class="skill-row"><strong>Languages:</strong> <span>C++, JavaScript</span></p>
-          <p class="skill-row"><strong>Web & API:</strong> <span>HTML, CSS, Winsock, HTTP API</span></p>
-          <p class="skill-row"><strong>Additional technologies studied and used:</strong> <span>Java, Python, React, MySQL</span></p>
+          <p class="skill-row"><strong>Languages:</strong> <span>C#, C++, JavaScript</span></p>
+          <p class="skill-row"><strong>Web & API:</strong> <span>ASP.NET Core 10, EF Core, HTML, CSS, HTTP API</span></p>
+          <p class="skill-row"><strong>Database:</strong> <span>SQLite, PostgreSQL</span></p>
+          <p class="skill-row"><strong>Additional technologies studied and used:</strong> <span>Winsock, Java, Python, React, MySQL</span></p>
           <p class="skill-row"><strong>Tools & deployment:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
           <p class="skill-row"><strong>Testing:</strong> <span>Functional testing, edge-case validation</span></p>
         </div>
@@ -174,13 +175,13 @@
         <h2>Selected Personal Projects</h2>
         <article class="project">
           <div class="project-heading">
-            <h3>Hotel Management Application</h3>
+            <h3>Hotel Desk — Hotel Management</h3>
           </div>
-          <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
+          <p class="tech">C# · ASP.NET Core 10 · EF Core · SQLite · PostgreSQL · xUnit</p>
           <ul>
-            <li>Separated administrator and customer workflows; the customer flow covers bookings, invoice review, and payment.</li>
-            <li>Validated room availability and stay dates; calculated charges by nights and services, supported partial payments, and rejected overpayments.</li>
-            <li>Built a Winsock HTTP server to serve the web interface and persist application data in a local file.</li>
+            <li>Implemented administrator/customer booking, check-in/out, and invoicing workflows with date, capacity, and room-availability validation.</li>
+            <li>Added partial payments, balance and overpayment checks, and idempotent payment retries.</li>
+            <li>Added API integration coverage for booking conflicts, early checkout, invoice creation, payment retries, and overpayment; all 13 tests passed.</li>
           </ul>
         </article>
         <article class="project">

@@ -156,15 +156,16 @@
     <main>
       <section>
         <h2>Tóm tắt</h2>
-        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin; tự xây dựng ứng dụng quản lý khách sạn bằng C++ và hai website tương tác. Các dự án bao gồm xử lý nghiệp vụ, phát triển chức năng web và triển khai website.</p>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin; tự xây dựng hệ thống quản lý khách sạn ASP.NET Core và hai website cá nhân. Dự án kết hợp xử lý đặt phòng/hóa đơn, phát triển API và kiểm thử chức năng.</p>
       </section>
 
       <section>
         <h2>Kỹ năng chuyên môn</h2>
         <div class="skills">
-          <p class="skill-row"><strong>Ngôn ngữ:</strong> <span>C++, JavaScript</span></p>
-          <p class="skill-row"><strong>Web & API:</strong> <span>HTML, CSS, Winsock, HTTP API</span></p>
-          <p class="skill-row"><strong>Công nghệ đã học và sử dụng:</strong> <span>Java, Python, React, MySQL</span></p>
+          <p class="skill-row"><strong>Ngôn ngữ:</strong> <span>C#, C++, JavaScript</span></p>
+          <p class="skill-row"><strong>Web & API:</strong> <span>ASP.NET Core 10, EF Core, HTML, CSS, HTTP API</span></p>
+          <p class="skill-row"><strong>Cơ sở dữ liệu:</strong> <span>SQLite, PostgreSQL</span></p>
+          <p class="skill-row"><strong>Công nghệ đã học và sử dụng:</strong> <span>Winsock, Java, Python, React, MySQL</span></p>
           <p class="skill-row"><strong>Công cụ & triển khai:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
           <p class="skill-row"><strong>Kiểm thử:</strong> <span>Kiểm thử chức năng, kiểm tra trường hợp biên</span></p>
         </div>
@@ -174,13 +175,13 @@
         <h2>Dự án cá nhân tiêu biểu</h2>
         <article class="project">
           <div class="project-heading">
-            <h3>Ứng dụng Quản lý Khách sạn</h3>
+            <h3>Hotel Desk — Quản lý khách sạn</h3>
           </div>
-          <p class="tech">C++ · Winsock · HTTP API · HTML · CSS · JavaScript</p>
+          <p class="tech">C# · ASP.NET Core 10 · EF Core · SQLite · PostgreSQL · xUnit</p>
           <ul>
-            <li>Tách luồng quản trị viên và khách; luồng khách tập trung vào đặt phòng, xem hóa đơn và thanh toán.</li>
-            <li>Kiểm tra tình trạng phòng và ngày lưu trú; tính tiền theo số đêm và dịch vụ, hỗ trợ thanh toán một phần và chặn thanh toán vượt số dư.</li>
-            <li>Xây dựng HTTP server bằng Winsock để phục vụ giao diện web; lưu dữ liệu ứng dụng vào tệp cục bộ.</li>
+            <li>Xây dựng luồng đặt phòng, nhận/trả phòng và lập hóa đơn cho quản trị viên/khách; kiểm tra ngày lưu trú, sức chứa và phòng đã được đặt.</li>
+            <li>Ghi nhận thanh toán từng phần, chặn thanh toán vượt số dư và hỗ trợ retry an toàn bằng idempotency key.</li>
+            <li>Bổ sung kiểm thử tích hợp API cho đặt phòng trùng, trả phòng sớm, lập hóa đơn, retry và thanh toán vượt; cả 13 bài kiểm thử đều đạt.</li>
           </ul>
         </article>
         <article class="project">
