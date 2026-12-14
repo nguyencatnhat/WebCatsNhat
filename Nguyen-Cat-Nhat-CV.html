@@ -132,7 +132,16 @@
     @page { size: A4; margin: 0; }
     @media print {
       html, body { width: 210mm; background: #fff; }
-      .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+      body { font-size: 9pt; line-height: 1.28; }
+      .page { width: 210mm; min-height: 297mm; margin: 0; padding: 12mm 15mm 9mm; box-shadow: none; }
+      section { margin-top: 3.6mm; }
+      h2 { margin-bottom: 1.4mm; }
+      .summary { line-height: 1.35; }
+      .project { margin-bottom: 2mm; padding-left: 2.5mm; }
+      .tech { margin: .4mm 0 .6mm; font-size: 7.5pt; }
+      ul { padding-left: 4mm; }
+      li { margin-bottom: .35mm; }
+      .skill-row { margin-bottom: .65mm; }
       a { text-decoration: none; }
     }
     @media screen and (max-width: 760px) {
@@ -156,7 +165,7 @@
     <main>
       <section>
         <h2>Profile</h2>
-        <p class="summary">Information Technology graduate focused on software and web application development. Independently built three personal projects, including an ASP.NET Core hotel management app and two interactive websites, with experience in business logic, API development, and testing.</p>
+        <p class="summary">Information Technology graduate with software and application support internship experience and hands-on web development projects. Independently built three personal projects, including an ASP.NET Core hotel management app and two interactive websites.</p>
       </section>
 
       <section>
@@ -169,6 +178,21 @@
           <p class="skill-row"><strong>Tools & deployment:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
           <p class="skill-row"><strong>Testing:</strong> <span>Functional testing, edge-case validation</span></p>
         </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Auphan Software Co., Ltd.</h3>
+            <p>Jun 2025 – Aug 2025</p>
+          </div>
+          <p class="tech">Software / Application Support Intern · District 6, Ho Chi Minh City, Vietnam</p>
+          <ul>
+            <li>Supported software testing, workflow verification, and issue reproduction in an enterprise software environment.</li>
+            <li>Assisted in troubleshooting application bugs, validating data integrity, and documenting technical findings for the development team.</li>
+          </ul>
+        </article>
       </section>
 
       <section>

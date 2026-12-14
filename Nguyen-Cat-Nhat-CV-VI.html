@@ -132,7 +132,16 @@
     @page { size: A4; margin: 0; }
     @media print {
       html, body { width: 210mm; background: #fff; }
-      .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+      body { font-size: 9pt; line-height: 1.28; }
+      .page { width: 210mm; min-height: 297mm; margin: 0; padding: 12mm 15mm 9mm; box-shadow: none; }
+      section { margin-top: 3.6mm; }
+      h2 { margin-bottom: 1.4mm; }
+      .summary { line-height: 1.35; }
+      .project { margin-bottom: 2mm; padding-left: 2.5mm; }
+      .tech { margin: .4mm 0 .6mm; font-size: 7.5pt; }
+      ul { padding-left: 4mm; }
+      li { margin-bottom: .35mm; }
+      .skill-row { margin-bottom: .65mm; }
       a { text-decoration: none; }
     }
     @media screen and (max-width: 760px) {
@@ -156,7 +165,7 @@
     <main>
       <section>
         <h2>Tóm tắt</h2>
-        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, hướng tới phát triển phần mềm và ứng dụng web. Tự xây dựng ba dự án cá nhân: hệ thống quản lý khách sạn ASP.NET Core và hai website tương tác. Kinh nghiệm thực hành tập trung vào xử lý nghiệp vụ, phát triển API, kiểm thử và triển khai.</p>
+        <p class="summary">Tốt nghiệp ngành Công nghệ thông tin, có kinh nghiệm thực tập hỗ trợ phần mềm/ứng dụng và thực hành phát triển web qua các dự án cá nhân. Đã tự xây dựng hệ thống quản lý khách sạn ASP.NET Core và hai website tương tác.</p>
       </section>
 
       <section>
@@ -168,6 +177,21 @@
           <p class="skill-row"><strong>Công cụ:</strong> <span>Git, GitHub, VS Code, Cloudflare Pages</span></p>
           <p class="skill-row"><strong>Đã học & sử dụng:</strong> <span>C++, Winsock, Java, Python, React, MySQL</span></p>
         </div>
+      </section>
+
+      <section>
+        <h2>Kinh nghiệm</h2>
+        <article class="project">
+          <div class="project-heading">
+            <h3>Công ty TNHH Phần mềm Auphan</h3>
+            <p>06/2025 – 08/2025</p>
+          </div>
+          <p class="tech">Thực tập sinh Hỗ trợ Phần mềm/Ứng dụng · Quận 6, TP. Hồ Chí Minh</p>
+          <ul>
+            <li>Hỗ trợ kiểm thử phần mềm, xác minh quy trình và tái hiện lỗi trong môi trường phần mềm doanh nghiệp.</li>
+            <li>Hỗ trợ xử lý lỗi ứng dụng, xác minh tính toàn vẹn dữ liệu và ghi nhận phát hiện kỹ thuật cho nhóm phát triển.</li>
+          </ul>
+        </article>
       </section>
 
       <section>
